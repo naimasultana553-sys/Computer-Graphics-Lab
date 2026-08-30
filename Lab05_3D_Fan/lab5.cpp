@@ -80,7 +80,7 @@ void fanBlade()
 {
     // a single blade: an elongated flat cuboid
     glPushMatrix();
-    glScalef(2.0, 0.15, 0.4);   // long, thin, flat
+    glScalef(1.4, 0.12, 0.3);   // long, thin, flat (stays inside the frustum)
     cube();
     glPopMatrix();
 }
@@ -90,7 +90,7 @@ void fan()
     // central hub (small cube sticking up)
     glPushMatrix();
     glTranslated(0, 0, 0);
-    glScalef(0.6, 0.6, 0.6);
+    glScalef(0.5, 0.5, 0.5);
     cube();
     glPopMatrix();
 
@@ -100,7 +100,7 @@ void fan()
         glPushMatrix();
         glRotatef(bladeAngle, 0, 1, 0);   // spin the whole blade assembly
         glRotatef(i * 90.0f, 0, 1, 0);    // place each blade at 90° intervals
-        glTranslated(1.3, 0, 0);          // offset each blade from the center
+        glTranslated(0.95, 0, 0);         // offset each blade from the center
         fanBlade();
         glPopMatrix();
     }
@@ -112,7 +112,7 @@ static void display(void)
 
     glPushMatrix();
 
-    glTranslatef(0, 0, -8);
+    glTranslatef(0, 0, -12);
 
     // Rotate the whole fan about its center
     glRotatef(degreeX, 1, 0, 0);
