@@ -1,0 +1,20 @@
+# Compiled / build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.ilk
+*.pdb
+*.dll
+
+# Build directories
+build/
+Debug/
+Release/
+.vs/
+
+# IDE / editor files
+*.suo
+.vscode/
+.idea/
+CMakeLists.txt.user
