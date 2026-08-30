@@ -3,6 +3,10 @@
 ## Overview
 This lab builds a **3D ceiling-style fan** made from colored unit cubes, following the exact same OpenGL pattern used in Lab 04. The fan has a central hub and **four blades** that can be spun, while the whole fan can also be tilted in 3D via the keyboard.
 
+<p align="center">
+  <img src="../assets/lab05.svg" alt="3D fan with hub and four rotating blades" width="600">
+</p>
+
 ## How it works
 - A `cube()` function draws a single unit cube with 6 differently-colored faces (`GL_QUADS`) — identical to Lab 04.
 - A `fanBlade()` function creates one elongated, flat blade by **scaling** the unit cube.

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+  <rect width="720" height="360" fill="#ffffff"/>
+  <text x="360" y="30" fill="#2c3e50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Lab 05 - 3D Fan (Hub + 4 rotating blades)</text>
+
+  <!-- fan hub (center) -->
+  <circle cx="320" cy="190" r="22" fill="#1d2b3a" stroke="#023047" stroke-width="2"/>
+
+  <!-- four blades around hub -->
+  <!-- up -->
+  <polygon points="320,160 300,60 340,60 320,160" fill="#e74c3c" stroke="#8c1d18" stroke-width="1.5"/>
+  <!-- down -->
+  <polygon points="320,220 300,320 340,320 320,220" fill="#2ecc71" stroke="#1e8449" stroke-width="1.5"/>
+  <!-- left -->
+  <polygon points="290,190 190,170 190,210 290,190" fill="#3498db" stroke="#1f618d" stroke-width="1.5"/>
+  <!-- right -->
+  <polygon points="350,190 450,170 450,210 350,190" fill="#f1c40f" stroke="#b7950b" stroke-width="1.5"/>
+
+  <!-- rotation arrow -->
+  <path d="M 460 120 A 160 160 0 0 1 490 260" fill="none" stroke="#8e44ad" stroke-width="3" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 z" fill="#8e44ad"/>
+    </marker>
+  </defs>
+
+  <!-- transforms / pattern -->
+  <text x="600" y="120" fill="#7f8c8d" font-family="Consolas, monospace" font-size="12">Pattern (like Lab 04):</text>
+  <text x="600" y="142" fill="#c0392b" font-family="Consolas, monospace" font-size="12">blade = cube scaled flat</text>
+  <text x="600" y="164" fill="#2980b9" font-family="Consolas, monospace" font-size="12">4 blades @ 90-degree steps</text>
+  <text x="600" y="186" fill="#8e44ad" font-family="Consolas, monospace" font-size="12">bladeAngle spins assembly</text>
+  <text x="600" y="212" fill="#7f8c8d" font-family="Arial, sans-serif" font-size="12">PushMatrix / PopMatrix</text>
+
+  <!-- controls -->
+  <text x="360" y="330" fill="#2c3e50" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Keyboard Controls</text>
+  <text x="190" y="352" fill="#555" font-family="Consolas, monospace" font-size="12" text-anchor="middle">r/t: spin blades   a-f: tilt fan</text>
+</svg>

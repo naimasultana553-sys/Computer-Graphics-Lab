@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220">
+  <rect width="720" height="220" fill="#f5f6fa"/>
+  <text x="360" y="28" fill="#2c3e50" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle">Computer Graphics Lab - Progression</text>
+
+  <g font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    <!-- boxes -->
+    <rect x="40"  y="70" width="150" height="60" rx="10" fill="#3498db"/>
+    <text x="115" y="95" fill="#fff" font-weight="bold">Lab 01</text>
+    <text x="115" y="114" fill="#eaf2f8">Basic Primitives</text>
+
+    <rect x="205" y="70" width="150" height="60" rx="10" fill="#e67e22"/>
+    <text x="280" y="95" fill="#fff" font-weight="bold">Lab 02</text>
+    <text x="280" y="114" fill="#fdf2e9">DDA Line Algorithm</text>
+
+    <rect x="370" y="70" width="150" height="60" rx="10" fill="#9b59b6"/>
+    <text x="445" y="95" fill="#fff" font-weight="bold">Lab 03</text>
+    <text x="445" y="114" fill="#f4ecf7">GLUT 3D Setup</text>
+
+    <rect x="535" y="70" width="150" height="60" rx="10" fill="#27ae60"/>
+    <text x="610" y="95" fill="#fff" font-weight="bold">Lab 04</text>
+    <text x="610" y="114" fill="#e9f7ef">3D Table (transforms)</text>
+  </g>
+
+  <!-- arrow from 04 to 05 -->
+  <defs>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 z" fill="#27ae60"/>
+    </marker>
+  </defs>
+  <line x1="685" y1="100" x2="705" y2="100" stroke="#27ae60" stroke-width="3" marker-end="url(#a2)"/>
+
+  <rect x="705" y="70" width="150" height="60" rx="10" fill="#16a085"/>
+  <text x="780" y="95" fill="#fff" font-weight="bold">Lab 05</text>
+  <text x="780" y="114" fill="#e8f8f5">3D Fan (blades)</text>
+
+  <text x="360" y="175" fill="#7f8c8d" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    Progression: 2D primitives → line rasterization → 3D pipeline setup → 3D transforms → complex 3D objects
+  </text>
+</svg>

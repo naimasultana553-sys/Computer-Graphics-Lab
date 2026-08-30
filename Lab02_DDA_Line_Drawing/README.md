@@ -3,6 +3,10 @@
 ## Overview
 This lab implements the **DDA (Digital Differential Analyzer)** line drawing algorithm — one of the fundamental rasterization algorithms in computer graphics. Given two endpoints, the program calculates every intermediate pixel that lies on the straight line between them and plots it on screen.
 
+<p align="center">
+  <img src="../assets/lab02.svg" alt="DDA line drawing algorithm" width="600">
+</p>
+
 ## How it works
 1. The user enters the coordinates of two endpoints: `(x1, y1)` and `(x2, y2)`.
 2. The algorithm computes `dx` and `dy`, then picks the larger absolute difference as the number of **steps**.

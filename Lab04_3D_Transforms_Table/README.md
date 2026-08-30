@@ -3,6 +3,10 @@
 ## Overview
 This lab renders a **3D table** built from colored unit cubes, and demonstrates **3D transformations**: translation (`glTranslatef`), scaling (`glScalef`), and rotation (`glRotatef`). The table can be rotated interactively around the X, Y, and Z axes using the keyboard.
 
+<p align="center">
+  <img src="../assets/lab04.svg" alt="3D table built from scaled cubes" width="600">
+</p>
+
 ## How it works
 - A `cube()` function draws a single unit cube with 6 differently-colored faces (`GL_QUADS`).
 - A `table()` function composes the table from **5 scaled cubes** — one top slab and four legs — using `glPushMatrix`/`glPopMatrix` to isolate each modeling transform.

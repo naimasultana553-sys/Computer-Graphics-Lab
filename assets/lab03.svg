@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+  <rect width="720" height="300" fill="#f5f6fa"/>
+  <text x="360" y="30" fill="#2c3e50" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Lab 03 - GLUT 3D Rendering Setup</text>
+
+  <!-- callbacks row -->
+  <text x="360" y="62" fill="#7f8c8d" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">GLUT Callback Handlers</text>
+  <g font-family="Consolas, monospace" font-size="12" text-anchor="middle">
+    <rect x="40"  y="78" width="120" height="40" rx="8" fill="#3498db"/>
+    <text x="100" y="103" fill="#fff">resize()</text>
+
+    <rect x="180" y="78" width="120" height="40" rx="8" fill="#e67e22"/>
+    <text x="240" y="103" fill="#fff">display()</text>
+
+    <rect x="320" y="78" width="120" height="40" rx="8" fill="#e74c3c"/>
+    <text x="380" y="103" fill="#fff">key()</text>
+
+    <rect x="460" y="78" width="120" height="40" rx="8" fill="#9b59b6"/>
+    <text x="520" y="103" fill="#fff">idle()</text>
+
+    <rect x="600" y="78" width="100" height="40" rx="8" fill="#27ae60"/>
+    <text x="650" y="103" fill="#fff">glutMainLoop</text>
+  </g>
+
+  <!-- setup features -->
+  <text x="360" y="170" fill="#7f8c8d" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Rendering Pipeline Settings</text>
+  <g font-family="Consolas, monospace" font-size="11" text-anchor="middle">
+    <rect x="60"  y="185" width="170" height="44" rx="8" fill="#1d2b3a"/>
+    <text x="145" y="205" fill="#7fd0ff">glFrustum(...)</text>
+    <text x="145" y="220" fill="#a0c4e8">Perspective projection</text>
+
+    <rect x="250" y="185" width="170" height="44" rx="8" fill="#1d2b3a"/>
+    <text x="335" y="205" fill="#7fd0ff">GLUT_DOUBLE|DEPTH</text>
+    <text x="335" y="220" fill="#a0c4e8">Double buffer + depth</text>
+
+    <rect x="440" y="185" width="170" height="44" rx="8" fill="#1d2b3a"/>
+    <text x="525" y="205" fill="#7fd0ff">glEnable(CULL_FACE)</text>
+    <text x="525" y="220" fill="#a0c4e8">Back-face culling</text>
+  </g>
+
+  <text x="360" y="268" fill="#e74c3c" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Note: display() is an empty placeholder - this lab is a rendering skeleton/template.</text>
+</svg>

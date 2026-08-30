@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320">
+  <rect width="720" height="320" fill="#1e1e1e"/>
+  <!-- title -->
+  <text x="360" y="30" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Lab 01 - Basic Primitives Output</text>
+
+  <!-- Triangle (GL_TRIANGLES) -->
+  <text x="150" y="70" fill="#ff8080" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">GL_TRIANGLES (Red)</text>
+  <polygon points="90,250 150,130 215,250" fill="#e74c3c"/>
+
+  <!-- Rectangle (GL_QUADS) -->
+  <text x="360" y="70" fill="#80ff80" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">GL_QUADS (Green)</text>
+  <rect x="285" y="130" width="150" height="120" fill="#2ecc71"/>
+
+  <!-- Line strip (GL_LINE_STRIP) -->
+  <text x="580" y="70" fill="#80b3ff" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">GL_LINE_STRIP (Blue)</text>
+  <polyline points="500,170 525,120 550,175 575,120 600,185 625,130 650,180"
+            fill="none" stroke="#3498db" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

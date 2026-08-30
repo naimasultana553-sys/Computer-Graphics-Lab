@@ -3,6 +3,10 @@
 ## Overview
 This lab is a **skeleton/template** for a 3D OpenGL application. It sets up a proper 3D rendering environment with a perspective camera, depth testing, and back-face culling. It is the foundation that later labs (e.g., the 3D table in Lab 04) build upon.
 
+<p align="center">
+  <img src="../assets/lab03.svg" alt="GLUT 3D rendering setup" width="600">
+</p>
+
 ## What is configured
 - **Perspective projection** using `glFrustum` (a symmetric perspective view volume).
 - **Double buffering** (`GLUT_DOUBLE`) with depth buffer (`GLUT_DEPTH`).

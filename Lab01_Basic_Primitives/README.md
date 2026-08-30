@@ -3,6 +3,10 @@
 ## Overview
 This lab introduces the most basic OpenGL drawing primitives. A single window renders three shapes side by side, each drawn with a different primitive type and color:
 
+<p align="center">
+  <img src="../assets/lab01.svg" alt="Lab 01 output - triangle, quad, line strip" width="600">
+</p>
+
 | Shape | Primitive | Color |
 |-------|-----------|-------|
 | Triangle | `GL_TRIANGLES` | Red |
