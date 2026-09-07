@@ -1,3 +1,5 @@
+﻿> Built by [Naima Sultana](https://github.com/naimasultana553-sys) | CSE Student, Bangladesh | [LinkedIn](https://www.linkedin.com/in/naima-sultana-76a678395)
+
 # Computer Graphics Lab
 
 A collection of **Computer Graphics** lab assignments implemented in **C / C++ with OpenGL (GLUT / freeglut)**. Each lab lives in its own folder with the complete source code and a dedicated README explaining the concept, how it works, and how to build and run it.
@@ -43,3 +45,4 @@ Computer-Graphics-Lab/
 - OpenGL + GLUT / freeglut libraries
 
 See each lab folder's README for specific compile & run instructions.
+
